@@ -1,0 +1,60 @@
+{
+  "description": "Fresh three-case reproduction of the retained grid/selector/price-polishing experiment. No old result files or caches are needed.",
+  "candidate_source": "data/candidate_sites.json",
+  "road_lookup": "generated/network_edge_lookup.csv",
+  "benchmark_caps": [
+    0,
+    0.05,
+    0.1,
+    0.25
+  ],
+  "report_caps": [
+    0.1,
+    0.25
+  ],
+  "road_cap": 0.5,
+  "prices": [
+    0.25,
+    0.5,
+    0.75,
+    1
+  ],
+  "budgets": [
+    40,
+    64
+  ],
+  "screen_tolerance": 0.001,
+  "screen_iterations": 3000,
+  "refinement_tolerances": [
+    0.0001,
+    5e-05
+  ],
+  "refinement_iterations": 5000,
+  "refinement_attempts": 2,
+  "metric_stability_fraction": 0.005,
+  "small_prices": [
+    0.05,
+    0.1
+  ],
+  "small_pair_trials": 6,
+  "price_polish_step": 0.1,
+  "price_polish_budget": 32,
+  "maximum_polished_price": 1.5,
+  "cases": [
+    {
+      "name": "reference_20",
+      "role": "development",
+      "network": "generated/reference__uniform_20.json"
+    },
+    {
+      "name": "kanata_heavy_20",
+      "role": "development",
+      "network": "generated/kanata_heavy__uniform_20.json"
+    },
+    {
+      "name": "barrhaven_heavy_20",
+      "role": "held_out",
+      "network": "generated/barrhaven_heavy__uniform_20.json"
+    }
+  ]
+}

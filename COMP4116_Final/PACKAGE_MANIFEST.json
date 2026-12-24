@@ -1,0 +1,140 @@
+{
+  "scope": "Minimal homogeneous 12,000-trip baseline and main toll-search reproduction; original working history retained separately.",
+  "excluded_runtime_folders": [
+    ".venv",
+    "__pycache__",
+    "generated",
+    "history",
+    "results"
+  ],
+  "files": {
+    ".gitignore": {
+      "bytes": 61,
+      "sha256": "a08de123b7f4123a21bd01e4db9ce4dbc242d6d2479e2761f519c2eedf684e68"
+    },
+    "convert_ottawa_network.py": {
+      "bytes": 13585,
+      "sha256": "86d335e905e8eca59396f84b7ebf92cfc36617059138bea848c90a9a0f5926c1"
+    },
+    "data/candidate_sites.json": {
+      "bytes": 1539,
+      "sha256": "c00033685dbe57424dd89900714662b78a41fcbf5de7641c8d6000cb75c73c1a"
+    },
+    "data/distributed_demand_settings.json": {
+      "bytes": 2602,
+      "sha256": "c8e68d7974fac2ec9acc709df92bc26ff044201e6fb40063309b1970f1c6a9da"
+    },
+    "data/ottawa_conversion_settings.json": {
+      "bytes": 1544,
+      "sha256": "fda75b7eac087b1e79c31096fe96a036cc1566fff556efaa9caa52e472127c05"
+    },
+    "data/pair_selection_settings.json": {
+      "bytes": 1318,
+      "sha256": "9117d40073c1432c77ba751f65292b9be99f484d9b01256f1492038c070b804c"
+    },
+    "data/reported_policies.json": {
+      "bytes": 1219,
+      "sha256": "49e7aa8ac53df7d987c3b8622629d5b665c653cd4b5846befd1af7471af5f10d"
+    },
+    "data/reported_reference_results.csv": {
+      "bytes": 1208,
+      "sha256": "9a4f8dfcd2998c5461322d0f7ec198aba1a1a6f45cdfb80047564625ac9ed6fc"
+    },
+    "data/road_selection_provenance.json": {
+      "bytes": 3157,
+      "sha256": "fb646ffc598c65fd327f182a4f8eeeab410abce9595a1c7395db2d908999428b"
+    },
+    "data/selected_roads.geojson": {
+      "bytes": 9459670,
+      "sha256": "1c5e103953171f75d80804a0000b46ac7184fea07559ca8fbbc2f94429a26c7f"
+    },
+    "data/sensitivity_settings.json": {
+      "bytes": 1511,
+      "sha256": "57c4e0d09bad3d6c03fe6905b9fc6639e9b573807d9240b52908e2a01688a8ab"
+    },
+    "policy_grid.py": {
+      "bytes": 402,
+      "sha256": "b15852c567c489b70853cc7791f2e97261849f942ac3710671bd8916b7deb90d"
+    },
+    "README.md": {
+      "bytes": 8659,
+      "sha256": "68d0c061552544e87f1c2066c094dd2cbdf818152b3bbfcdf14baf8f8a7fa0bb"
+    },
+    "requirements.txt": {
+      "bytes": 138,
+      "sha256": "188062e94f7c9ada2a79626275d74848dd7a13d25f63361e288089110f2ea14b"
+    },
+    "run_baseline.py": {
+      "bytes": 7887,
+      "sha256": "b8339cfd93dacb6bbd8c10a8a735858bfa620e823b06a835b6fe8db36f677b98"
+    },
+    "run_experiment.py": {
+      "bytes": 10442,
+      "sha256": "3b2e88ac7711636b230ec9ddf792775df7fb16b341216e943fcc65715d70c6d6"
+    },
+    "run_pair_selection_experiments.py": {
+      "bytes": 16239,
+      "sha256": "8f5302cd30090103ece9fab1af8fea897baec6efdd82685bf89e7a98b3fdde4f"
+    },
+    "tests/test_core.py": {
+      "bytes": 2070,
+      "sha256": "a6f298b2f97e8417201bf1adb423699e4487c4c8303fe16cf0bc8b1bc5ff80fe"
+    },
+    "traffic/__init__.py": {
+      "bytes": 71,
+      "sha256": "7ebea361bfe6546494a77bb4cce42d0071ded810e1e9ab835f340155b099ba05"
+    },
+    "traffic/advanced_search.py": {
+      "bytes": 23839,
+      "sha256": "8b0b2fff156f6b151302de10f4b17b536537be95208a493ed8f43aa602945e0d"
+    },
+    "traffic/assignment.py": {
+      "bytes": 9416,
+      "sha256": "ecd6993d8d6714a8c1272a9e36696b0c2596d3199377c5699d5bc62a3cbd4d71"
+    },
+    "traffic/evaluation.py": {
+      "bytes": 2747,
+      "sha256": "f6e5374549368d5a928e761669a7487827d967ea602ed79acf0d42b10dfa45f4"
+    },
+    "traffic/geo.py": {
+      "bytes": 2081,
+      "sha256": "a1103554b8104e61680dcc6b157e192c0f90fe919cddcd82c3d252f34c95e3ff"
+    },
+    "traffic/model.py": {
+      "bytes": 4746,
+      "sha256": "0857542f1fbd06ddfbae648d6eba01b3312ef042359aa1d41660ffcb380fbc2e"
+    },
+    "traffic/multiclass.py": {
+      "bytes": 4766,
+      "sha256": "f894e93063458a204c65e47d32a9ef34b8cae10a362a2b0d6f9ade04bc89236a"
+    },
+    "traffic/pair_selection.py": {
+      "bytes": 6762,
+      "sha256": "6d152b1fedd02919ca45ca9a549572b20f59d02393b69c5e1f6a00ef0a948513"
+    },
+    "traffic/policy_menu.py": {
+      "bytes": 1637,
+      "sha256": "1fffc5851643d7159713102aea39e810cb5b3129c1e3a15eaf7effa5769ccf00"
+    },
+    "traffic/reproducibility.py": {
+      "bytes": 4219,
+      "sha256": "2fc199cd0aa90bc103fc5a98e59a74d2bb6e27e7b29673c58014c911d5d2c70c"
+    },
+    "traffic/road_protection.py": {
+      "bytes": 3447,
+      "sha256": "2a0dd0ee05f17aed5acfd11083b7fd76e7f59e69561df0946df6959471db0abe"
+    },
+    "traffic/scenarios.py": {
+      "bytes": 4719,
+      "sha256": "a1a717732650122f34fe09ea10f0b75a09c1cdbe0b94277c458dd1d1e396e606"
+    },
+    "traffic/sensitivity.py": {
+      "bytes": 3022,
+      "sha256": "a3a114635efe0b7771f341fbde319574b701a166ca64e314c53e85678d986da8"
+    },
+    "traffic/toll_search.py": {
+      "bytes": 7796,
+      "sha256": "78960627961ea9b7cd6aea47570f4553dfba0dd99f935b54d2f354066c495927"
+    }
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "created_at_utc": "2026-11-28T10:51:37.258225+00:00",
+  "sources": {
+    "roads": {
+      "url": "https://maps.ottawa.ca/arcgis/rest/services/Road_Information/MapServer/3",
+      "bbox": null,
+      "fields": [
+        "OBJECTID",
+        "RD_SEGMENT_ID",
+        "FULL_ROADNAME_EN",
+        "ROAD_NAME",
+        "SUBTYPE_TEXT",
+        "SUBCLASS",
+        "CURRENT_STATUS",
+        "FLOW",
+        "GRADE_SEPARATED"
+      ],
+      "downloaded_at_utc": "2026-11-28T10:51:34.039190+00:00"
+    },
+    "counts": {
+      "url": "https://services.arcgis.com/G6F8XLCl5KtAlZ2G/arcgis/rest/services/Transportation_Midblock_Volume_2025/FeatureServer/0",
+      "bbox": null,
+      "fields": [
+        "FID",
+        "Geo_ID",
+        "Midblock",
+        "AADT_Year",
+        "AADT_Volume"
+      ],
+      "downloaded_at_utc": "2026-11-28T10:51:36.469702+00:00"
+    }
+  },
+  "settings": {
+    "bbox": null,
+    "min_aadt_vehicles_per_day": 5000,
+    "match_radius_metres": 75,
+    "activity_scope": "road",
+    "keep_road_names": [],
+    "always_keep_classes": [
+      "arterial road",
+      "city freeway",
+      "major collector road",
+      "provincial highway"
+    ]
+  },
+  "road_features_loaded": 29492,
+  "road_features_considered": 29121,
+  "skipped_roads": {
+    "non_general_traffic": 129,
+    "non_operational": 242
+  },
+  "selected_road_features": 6001,
+  "excluded_road_features": 23120,
+  "selection_reasons": {
+    "core_road_class": 5587,
+    "activity_on_same_named_road": 400,
+    "activity_on_segment": 14
+  },
+  "considered_road_classes": {
+    "arterial road": 3976,
+    "collector road": 4702,
+    "local road": 18573,
+    "major collector road": 990,
+    "provincial highway": 542,
+    "federally owned road": 208,
+    "unofficial": 51,
+    "city freeway": 79
+  },
+  "selected_road_classes": {
+    "arterial road": 3976,
+    "collector road": 354,
+    "major collector road": 990,
+    "provincial highway": 542,
+    "local road": 55,
+    "city freeway": 79,
+    "federally owned road": 5
+  },
+  "count_features_loaded": 742,
+  "count_matching": {
+    "name_and_distance": 737,
+    "unmatched": 4,
+    "nearest_only": 1
+  },
+  "unmatched_reasons": {
+    "no_road_within_match_radius": 4
+  },
+  "assumptions": [
+    "Initial AADT cutoff is illustrative and configurable, not an empirical relevance criterion.",
+    "Counts match within a distance radius; names are preferred but nearest-only matching is allowed.",
+    "For repeated measurements, use the newest year and the largest count within that year.",
+    "Road scope shares that count along the same named road inside the study area for selection only.",
+    "An unmeasured road has unknown activity, not zero traffic; unmeasured minor roads are excluded by default.",
+    "Daily counts are never treated as hourly capacity, hourly demand, or assigned simulation flow.",
+    "Spatial filtering uses approximate bounding-box overlap and retains complete road segments.",
+    "This selects map features; it does not create routing topology, preserve every detour, or calibrate demand."
+  ]
+}

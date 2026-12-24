@@ -1,0 +1,21 @@
+{
+  "description": "Illustrative modeling assumptions, not measured Ottawa speeds, capacities, or commuter demand. Capacities are per directed edge in vehicles/hour.",
+  "coordinate_precision": 6,
+  "value_of_time_dollars_per_hour": 20.0,
+  "bpr_alpha": 0.15,
+  "bpr_beta": 4.0,
+  "maximum_demand_snap_metres": 2000,
+  "profiles": {
+    "highway": {"road_type": "highway", "speed_kph": 100, "capacity_vehicles_per_hour": 3600, "toll_candidate": true},
+    "ramp": {"road_type": "highway", "speed_kph": 50, "capacity_vehicles_per_hour": 900, "toll_candidate": false},
+    "arterial": {"road_type": "arterial", "speed_kph": 50, "capacity_vehicles_per_hour": 1800, "toll_candidate": false},
+    "major_collector": {"road_type": "connector", "speed_kph": 50, "capacity_vehicles_per_hour": 1000, "toll_candidate": false},
+    "collector": {"road_type": "connector", "speed_kph": 40, "capacity_vehicles_per_hour": 800, "toll_candidate": false},
+    "local": {"road_type": "connector", "speed_kph": 30, "capacity_vehicles_per_hour": 500, "toll_candidate": false},
+    "other": {"road_type": "connector", "speed_kph": 50, "capacity_vehicles_per_hour": 1000, "toll_candidate": false}
+  },
+  "demand": [
+    {"origin_name": "Kanata", "origin_position": [-75.916, 45.310], "destination_name": "Downtown", "destination_position": [-75.700, 45.420], "vehicles_per_hour": 3000},
+    {"origin_name": "Barrhaven", "origin_position": [-75.747, 45.273], "destination_name": "Downtown", "destination_position": [-75.700, 45.420], "vehicles_per_hour": 2000}
+  ]
+}

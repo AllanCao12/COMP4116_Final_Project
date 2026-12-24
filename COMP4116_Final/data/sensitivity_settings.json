@@ -1,0 +1,24 @@
+{
+  "description": "Exploratory synthetic sensitivity at 12000 vehicles/hour. Hold the toll policy and total demand fixed; vary trip distribution and values of time.",
+  "demand_multiplier": 1.5,
+  "fixed_tolls": {"e004543": 0.75, "e008944": 0.5},
+  "tolerances": [0.001, 0.0005],
+  "iterations": 3000,
+  "stability_fraction": 0.005,
+  "distributions": [
+    {"name": "reference", "description": "Original 60/40 Kanata/Barrhaven focal commute split and downtown destination weights."},
+    {"name": "kanata_heavy", "description": "80/20 Kanata/Barrhaven focal commute split; background and total demand unchanged.", "commute_shares": {"Kanata commute": 0.8, "Barrhaven commute": 0.2}},
+    {"name": "barrhaven_heavy", "description": "40/60 Kanata/Barrhaven focal commute split; background and total demand unchanged.", "commute_shares": {"Kanata commute": 0.4, "Barrhaven commute": 0.6}},
+    {"name": "downtown_west_focus", "description": "Downtown-bound trips use destination weights 70/20/10 instead of 40/35/25.", "downtown_destination_weights": {"downtown_west": 0.7, "downtown_central": 0.2, "downtown_east": 0.1}}
+  ],
+  "value_of_time_profiles": [
+    {"name": "uniform_10", "shared_value": 10},
+    {"name": "uniform_20", "shared_value": 20},
+    {"name": "uniform_30", "shared_value": 30},
+    {"name": "mixed_mean_20", "classes": [
+      {"name": "low", "value": 10, "share": 0.25},
+      {"name": "middle", "value": 20, "share": 0.5},
+      {"name": "high", "value": 30, "share": 0.25}
+    ]}
+  ]
+}

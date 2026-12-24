@@ -1,0 +1,49 @@
+{
+  "description": "four-site shortlist from the original reference baseline",
+  "candidates": [
+    {
+      "road_id": "e008944",
+      "baseline_flow_vehicles_per_hour": 6225.661895990691,
+      "baseline_delay_vehicle_minutes_per_hour": 6486.48430453677,
+      "position": [
+        -75.73311368676701,
+        45.39101758300708
+      ],
+      "road_name": "Highway 417",
+      "selection_reason": "first_used_segment_on_corridor"
+    },
+    {
+      "road_id": "e007798",
+      "baseline_flow_vehicles_per_hour": 1000.0,
+      "baseline_delay_vehicle_minutes_per_hour": 0.5869204517886528,
+      "position": [
+        -75.80515374994779,
+        45.32111879895212
+      ],
+      "road_name": "Highway 416",
+      "selection_reason": "first_used_segment_on_corridor"
+    },
+    {
+      "road_id": "e001512",
+      "baseline_flow_vehicles_per_hour": 5448.164899285556,
+      "baseline_delay_vehicle_minutes_per_hour": 3015.180596635621,
+      "position": [
+        -75.77840911135141,
+        45.35556711645802
+      ],
+      "road_name": "Highway 417",
+      "selection_reason": "spatial_spacing"
+    },
+    {
+      "road_id": "e004543",
+      "baseline_flow_vehicles_per_hour": 5448.164899285556,
+      "baseline_delay_vehicle_minutes_per_hour": 2988.7669652316763,
+      "position": [
+        -75.75994344118573,
+        45.36641176631528
+      ],
+      "road_name": "Highway 417",
+      "selection_reason": "spatial_spacing"
+    }
+  ]
+}

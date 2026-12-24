@@ -1,0 +1,34 @@
+{
+  "description": "Synthetic representative peak-hour scenarios; these points, trip totals and weights are illustrative, not measured Ottawa OD demand.",
+  "multipliers": [1, 1.5, 2, 3],
+  "maximum_snap_metres": 2000,
+  "zones": {
+    "kanata_west": {"label": "Kanata West", "position": [-75.925, 45.310]},
+    "kanata_north": {"label": "Kanata North", "position": [-75.932, 45.351]},
+    "kanata_south": {"label": "Kanata South", "position": [-75.887, 45.289]},
+    "barrhaven_west": {"label": "Barrhaven West", "position": [-75.772, 45.272]},
+    "barrhaven_central": {"label": "Barrhaven Central", "position": [-75.747, 45.273]},
+    "barrhaven_east": {"label": "Barrhaven East", "position": [-75.713, 45.282]},
+    "downtown_west": {"label": "Downtown West", "position": [-75.713, 45.417]},
+    "downtown_central": {"label": "Downtown Central", "position": [-75.700, 45.420]},
+    "downtown_east": {"label": "Downtown East", "position": [-75.686, 45.424]},
+    "inner_west": {"label": "Inner West", "position": [-75.764, 45.371]},
+    "south": {"label": "South Ottawa", "position": [-75.661, 45.345]},
+    "east": {"label": "East Ottawa", "position": [-75.616, 45.421]}
+  },
+  "groups": [
+    {"name": "Kanata commute", "kind": "commute", "vehicles_per_hour": 3000,
+     "origins": {"kanata_west": 1, "kanata_north": 1, "kanata_south": 1},
+     "destinations": {"downtown_west": 0.4, "downtown_central": 0.35, "downtown_east": 0.25}},
+    {"name": "Barrhaven commute", "kind": "commute", "vehicles_per_hour": 2000,
+     "origins": {"barrhaven_west": 1, "barrhaven_central": 1, "barrhaven_east": 1},
+     "destinations": {"downtown_west": 0.4, "downtown_central": 0.35, "downtown_east": 0.25}},
+    {"name": "East commute", "kind": "background", "vehicles_per_hour": 1000,
+     "origins": {"east": 1}, "destinations": {"downtown_west": 0.4, "downtown_central": 0.35, "downtown_east": 0.25}},
+    {"name": "West to East", "kind": "background", "vehicles_per_hour": 500, "origins": {"inner_west": 1}, "destinations": {"east": 1}},
+    {"name": "South to West", "kind": "background", "vehicles_per_hour": 500, "origins": {"south": 1}, "destinations": {"inner_west": 1}},
+    {"name": "West to South", "kind": "background", "vehicles_per_hour": 400, "origins": {"inner_west": 1}, "destinations": {"south": 1}},
+    {"name": "Downtown to West", "kind": "background", "vehicles_per_hour": 300, "origins": {"downtown_central": 1}, "destinations": {"inner_west": 1}},
+    {"name": "East to South", "kind": "background", "vehicles_per_hour": 300, "origins": {"east": 1}, "destinations": {"south": 1}}
+  ]
+}

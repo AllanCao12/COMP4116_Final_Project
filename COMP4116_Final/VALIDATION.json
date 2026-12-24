@@ -1,0 +1,126 @@
+{
+  "purpose": "Engineering verification of the minimal submission package; no new model or scientific optimality claim.",
+  "date": "2026-12-19",
+  "environment": {
+    "python": "3.9.7",
+    "networkx": "3.2.1",
+    "numpy": "1.25.2",
+    "scipy": "1.13.1",
+    "matplotlib": "3.7.2"
+  },
+  "core_unit_tests": {
+    "passed": 3,
+    "scope": [
+      "known symmetric equilibrium",
+      "toll response and generalized-cost equality",
+      "nonnegative flows and node conservation"
+    ]
+  },
+  "unchanged_core_modules_ast_checked": [
+    "__init__.py",
+    "advanced_search.py",
+    "assignment.py",
+    "evaluation.py",
+    "model.py",
+    "multiclass.py",
+    "pair_selection.py",
+    "policy_menu.py",
+    "reproducibility.py",
+    "road_protection.py",
+    "scenarios.py",
+    "sensitivity.py",
+    "toll_search.py"
+  ],
+  "regenerated_case_fingerprints_match_original": {
+    "reference": "0f8d4bbaafdce5f76418d98fadb5c78b9080b62faa075c850864a2a9f6dbbadd",
+    "kanata_heavy": "de61c2fc8a4057d1d3c33b864bd821231eabd84284981e943ae6a41dedf1e1f4",
+    "barrhaven_heavy": "d74f394cc0a633f014c2e327d77ce19172dd6324d8c8a0003840128c58a0589b"
+  },
+  "cold_baseline": {
+    "average_trip_minutes": 20.476413287625075,
+    "relative_gap": 4.98758847709136e-05,
+    "iterations": 2118,
+    "converged": true
+  },
+  "isolated_extracted_archive": {
+    "unit_tests_passed": 3,
+    "cold_baseline_matches_exactly": true,
+    "uses_full_project_inputs_or_source": false,
+    "dependencies": "Existing tested virtual environment; a new pip installation was not tested."
+  },
+  "fixed_policy_reproduction": {
+    "policies": 5,
+    "all_converged_stable_and_raw_caps_met": true,
+    "maximum_difference_from_recorded_mean_seconds": 0.0750189126819123
+  },
+  "cold_reference_search": {
+    "grid_policies": 113,
+    "polished_policies": 27,
+    "refined_finalists": 23,
+    "all_screening_converged": true,
+    "all_finalists_stable_and_converged": true,
+    "scope": "Matched coarse-grid comparisons and separately polished prices; menu winners best among checked finalists.",
+    "menu": [
+      {
+        "objective": "minimum_total_travel_time",
+        "aggregate_cap": null,
+        "individual_road_cap": null,
+        "status": "improvement_found",
+        "tolls": {
+          "e004543": 0.75,
+          "e008944": 0.6
+        },
+        "average_trip_minutes": 19.62082296954555
+      },
+      {
+        "objective": "aggregate_10",
+        "aggregate_cap": 0.1,
+        "individual_road_cap": null,
+        "status": "improvement_found",
+        "tolls": {
+          "e001512": 0.25,
+          "e008944": 0.5
+        },
+        "average_trip_minutes": 19.93082902092983
+      },
+      {
+        "objective": "aggregate_10_and_road_50",
+        "aggregate_cap": 0.1,
+        "individual_road_cap": 0.5,
+        "status": "improvement_found",
+        "tolls": {
+          "e001512": 0.05,
+          "e008944": 0.25
+        },
+        "average_trip_minutes": 20.23583432992103
+      },
+      {
+        "objective": "aggregate_25",
+        "aggregate_cap": 0.25,
+        "individual_road_cap": null,
+        "status": "improvement_found",
+        "tolls": {
+          "e004543": 0.75,
+          "e008944": 0.6
+        },
+        "average_trip_minutes": 19.62082296954555
+      },
+      {
+        "objective": "aggregate_25_and_road_50",
+        "aggregate_cap": 0.25,
+        "individual_road_cap": 0.5,
+        "status": "improvement_found",
+        "tolls": {
+          "e001512": 0.05,
+          "e008944": 0.25
+        },
+        "average_trip_minutes": 20.23583432992103
+      }
+    ]
+  },
+  "notes": [
+    "Historical reported result tables are retained as references, not substituted for fresh calculation.",
+    "Tiny solver/warm-start differences are expected.",
+    "Runtime outputs and archives stay in the working copy and are excluded from this submission ZIP."
+  ]
+}

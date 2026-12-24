@@ -1,0 +1,51 @@
+{
+  "scope": "Fixed-policy reproduction of the original reference scenario; expected values are comparison targets, never solver inputs.",
+  "policies": [
+    {
+      "name": "baseline",
+      "tolls": {},
+      "aggregate_cap": null,
+      "road_cap": null,
+      "expected_mean_minutes": 20.476413287625075
+    },
+    {
+      "name": "intermediate",
+      "tolls": {
+        "e008944": 0.5
+      },
+      "aggregate_cap": 0.1,
+      "road_cap": null,
+      "expected_mean_minutes": 20.087461263103858
+    },
+    {
+      "name": "final_10cap",
+      "tolls": {
+        "e001512": 0.25,
+        "e008944": 0.5
+      },
+      "aggregate_cap": 0.1,
+      "road_cap": null,
+      "expected_mean_minutes": 19.93082902092983
+    },
+    {
+      "name": "final_25cap",
+      "tolls": {
+        "e004543": 0.75,
+        "e008944": 0.6
+      },
+      "aggregate_cap": 0.25,
+      "road_cap": null,
+      "expected_mean_minutes": 19.62082296954555
+    },
+    {
+      "name": "final_road50",
+      "tolls": {
+        "e001512": 0.05,
+        "e008944": 0.25
+      },
+      "aggregate_cap": 0.1,
+      "road_cap": 0.5,
+      "expected_mean_minutes": 20.23583432992103
+    }
+  ]
+}
